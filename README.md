@@ -13,7 +13,7 @@ Não apagar nem editar as releases à mão: publicam-se pelo `publicar.bat --env
 
 | App | Versão atual | Instalador |
 |---|---|---|
-| EG_IA | 2026.12.13 | [EG_IA_Setup.exe](https://github.com/Elevar-Global/EG_Releases/releases/download/EG_IA/canal/EG_IA_Setup.exe) |
+| EG_IA | 2026.12.18 | [EG_IA_Setup.exe](https://github.com/Elevar-Global/EG_Releases/releases/download/EG_IA/canal/EG_IA_Setup.exe) |
 | PDF para Compras | 2026.11.40 | [EG_Atualizador.exe](https://github.com/Elevar-Global/EG_Releases/releases/download/EG_PDF2Compras/canal/EG_Atualizador.exe) |
 
 Versões anteriores: [Releases](https://github.com/Elevar-Global/EG_Releases/releases).
